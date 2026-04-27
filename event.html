@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleshet.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+
+      <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script> 
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  
+
+
+<!--JAVA SCRIPT-->
+
+<!--js navbar-->
+<script>
+window.addEventListener("scroll", function() {
+  let nav = document.getElementById("navWrap");
+
+  if (window.scrollY > 100) {
+    nav.classList.add("scrolled");
+  } else {
+    nav.classList.remove("scrolled");
+  }
+});
+
+
+    window.addEventListener("scroll", function() {
+      let nav = document.getElementById("navWrap");
+
+      if (window.scrollY > 100) {0 
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+
+</script>
+
+
+<!-- NAV WRAPPER -->
+  <div id="navWrap" class="nav-wrapper">
+
+    <!-- TOPBAR -->
+    <div class="topbar d-flex justify-content-between">
+      <div>
+        <i class="bi bi-geo-alt icon"></i> Jakarta
+        <i class="bi bi-envelope ms-3 icon"></i> email@gmail.com
+      </div>
+      <div>
+        <i class="bi bi-facebook me-2"></i>
+        <i class="bi bi-instagram me-2"></i>
+        <i class="bi bi-twitter me-2"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+      <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold text-success">Environs</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="casues.html">Casues</a></li>
+            <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+            
+            <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Pages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li> 
+            <li><a class="dropdown-item" href="galery.html">Galery</a></li>
+            <li><a class="dropdown-item" href="vountir.html">Volunteer</a></li>
+            <li><a class="dropdown-item" href="donation.html">Donation</a></li>
+            <li><a class="dropdown-item" href="error.html">404 error</a></li>
+  
+          </ul>
+        </li>
+            
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <a class="btn-donatet px-2 ">Donate Now</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+
+ <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="asset/penggalan dana.jpg" class="d-block w-100 hero-img">
+
+        <div class="carousel-caption">
+          <h6>UPCOMING EVENTS</h6>
+          <h1 class="fw-bold">UPCOMING EVENTS</h1>
+          <p>Temukan berbagai informasi lengkap mengenai program, kegiatan, dan cerita inspiratif dari kami. Halaman ini dirancang untuk memberikan gambaran menyeluruh tentang apa yang kami lakukan.</p>
+          <a href="#" class="btn btn-success">Daftar Relawan</a>
+        </div>
+      </div>
+    </div>
+</br>
+
+
+
+<!--UPCOMING EVECTS-->
+<div class="container py-5">
+
+  <h3 class="text-center text-success mb-4">UPCOMING EVENTS</h3>
+  <h5 class="text-center text-success">Bantulah hari ini  karena besok mungkin anda yang akan membutuhkan lebih banyak bantuan!</h5> 
+
+  <!-- tombol -->
+  <div class="d-flex justify-content-between mb-3">
+    <button id="back" class="btn-arrow">←</button>
+    <button id="next" class="btn-arrow">→</button>
+  </div>
+
+  <!-- SLIDER -->
+  <div class="slider" id="slider">
+
+    <!-- CARD 1 -->
+    <div class="env-card">
+      <img src="asset/anak1.jpg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Membuat Rencana Kebersihan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan..
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="env-card">
+      <img src="asset/pemandangan 22.jpg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Kegiatan Lingkungan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan.</p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="env-card">
+      <img src="asset/stop 2.jpg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Aksi Bersih Lingkungan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan.
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+    <!-- CARD 4 -->
+    <div class="env-card">
+      <img src="asset/ULUR TANGAN.jpg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Aksi Bersih Lingkungan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan.
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+    <!-- CARD 5 -->
+    <div class="env-card">
+      <img src="asset/gambar 3.jpeg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Aksi Bersih Lingkungan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan.
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+    <!-- CARD 6 -->
+    <div class="env-card">
+      <img src="asset/stop 2.jpg">
+
+      <div class="content">
+        <div class="info">
+          <span><i class="bi bi-geo-fill"></i> Dubai</span>
+          <span><i class="bi bi-calendar-heart-fill"></i> 10 Feb 2023</span>
+        </div>
+        <h6 class="text-dark">Aksi Bersih Lingkungan</h6>
+        <p>
+          bukan hanya sekadar menyusun jadwal membersihkan suatu tempat, tetapi juga mencerminkan kepedulian terhadap lingkungan dan kesehatan bersama. Rencana kebersihan yang baik dimulai dari memahami kondisi area yang akan dibersihkan.
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+</br>
+
+      
+
+
+<!--FOOTER-->
+
+<footer class="footer-dark">
+  
+  <div class="footer-container">
+    <div class="row gy-4">
+
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h5>Newsletter</h5>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+        <div class="footer-input">
+          <input type="email" placeholder="Enter your email">
+          <button>SignUp</button>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3">
+        <h5>Our Services</h5>
+        <ul>
+          <li>Ocean Turtle</li>
+          <li>White Tiger</li>
+          <li>Social Ecology</li>
+          <li>Loneliness</li>
+          <li>Beauty of Life</li>
+          <li>Present for You</li>
+        </ul>
+      </div>
+
+      <!-- Volunteer -->
+      <div class="col-md-3">
+        <h5>Volunteer</h5>
+        <ul>
+          <li>Karen Doner</li>
+          <li>Jack Sparrow</li>
+          <li>Michael Brown</li>
+          <li>Sarah Green</li>
+          <li>Robert Downey</li>
+          <li>Chris Hemming</li>
+        </ul>
+      </div>
+
+      <!-- Gallery -->
+      <div class="col-md-3">
+        <h5>Our Gallery</h5>
+        <div class="footer-gallery">
+          <img src="asset/gambar 1.jpg">
+          <img src="asset/ekowisata.jpg">
+          <img src="asset/bawah laut.jpg">
+          <img src="asset/pemandangan 23.jpg">
+          <img src="asset/stop3.jpg">
+          <img src="asset/alam.navbar3.jpg">
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <p>© Environs 2025</p>
+
+      <div class="social">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+
+      <div class="footer-icons">
+        <i class="bi bi-heart"></i>
+        <i class="bi bi-globe"></i>
+        <i class="bi bi-arrow-up"></i>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+</footer>
+
+
+
+

@@ -1,0 +1,50 @@
+/*ERROR*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* container */
+.error-container {
+    text-align: center;
+}
+
+/* angka 404 */
+.error-container h1 {
+    font-size: 120px;
+    margin: 0;
+    color: #d30a0a;
+}
+
+/* judul */
+.error-container h2 {
+    margin: 10px 0;
+}
+
+/* deskripsi */
+.error-container p {
+    margin: 20px 0;
+    color: #ccc;
+}
+
+/* tombol */
+.btn {
+    text-decoration: none;
+    background: #d11515;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+/* hover */
+.btn:hover {
+    background: #d51818;
+    transform: scale(1.1);
+}
